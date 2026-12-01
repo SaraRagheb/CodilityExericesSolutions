@@ -1,11 +1,9 @@
 
-
 """
 CountDiv - Codility Prefix Sums Lesson
 
 Calculates the number of integers divisible by K within the inclusive range [A..B].
 """
-
 
 def CountDiv(a: int, b: int, k: int) -> int:
     """
